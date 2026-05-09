@@ -1,0 +1,25 @@
+@model List<OnlineBookstore.Models.Book>
+
+<form method="get">
+    <input type="text" name="keyword" placeholder="Search by title or author" />
+    <button type="submit">Search</button>
+</form>
+
+<table>
+    <tr>
+        <th>Title</th>
+        <th>Author</th>
+        <th>Price</th>
+        <th>Stock</th>
+    </tr>
+
+@foreach (var book in Model)
+{
+    <tr>
+        <td>@book.Title</td>
+        <td>@book.Author</td>
+        <td>@book.Price</td>
+        <td>@book.Stock</td>
+    </tr>
+}
+</table>
